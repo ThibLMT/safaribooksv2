@@ -121,7 +121,7 @@ class OreillyEpubParser:
 
     def parse_and_replace_html(self, x, info: dict):
         direct_file_path_denominator = reduce(
-            lambda a, y: a + "../" if y == "/" else a, info["full_path"], initial=""
+            lambda a, y: a + "../" if y == "/" else a, info["full_path"], ""
         )
 
         d = PyQuery(
